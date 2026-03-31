@@ -1,0 +1,44 @@
+<?xml version="1.0"?>
+<rss xmlns:g="http://base.google.com/ns/1.0" version="2.0">
+	<channel>
+		<title>Фид Русклимат</title>
+		<link>https://b2b.rusklimat.com</link>
+		<description>Выгрузка товаров русклимат в RR по типу google фида RSS 2.0</description>
+        <lastBuildDate>Tue, 31 Mar 2026 11:45:15 +0300</lastBuildDate>
+		<item>
+			<g:id>9f60968e-321c-11dd-bc65-00304883a34f</g:id>
+			<g:title>Решетка настенная двухрядная SHUFT 2 WA 1000x200</g:title>
+			<g:description><![CDATA[]]></g:description>
+			<g:link>https://b2b.rusklimat.com/catalog/product/nastennaya-dvukhryadnaya-reshetka-shuft-2-wa-1000-200/</g:link>
+			<g:image_link>https://rkcdn.ru/products/6013e75d-4e96-11ef-b8d9-00505601218a/srcSmall.jpg</g:image_link>
+			<g:condition>new</g:condition>
+			<g:availability>in stock</g:availability>
+			<g:price>3480 RUB</g:price>
+			<g:brand>SHUFT</g:brand>
+			<g:mpn>НС-0006914</g:mpn>
+			<g:product_type>Главная &gt; Вентиляция &gt; Сетевые элементы &gt; Решетки вентиляционные настенные</g:product_type>
+			<g:product_type>Главная &gt; Теплоизоляция &gt; Паралон</g:product_type>
+
+			<g:custom_label_0>686175</g:custom_label_0>
+            <g:custom_label_1>НС-0006914</g:custom_label_1>
+		</item>
+		<item>
+			<g:id>9f609694-321c-11dd-bc65-00304883a34f</g:id>
+			<g:title>Решетка настенная однорядная SHUFT 1 WA 100x100</g:title>
+			<g:description><![CDATA[]]></g:description>
+			<g:link>https://b2b.rusklimat.com/catalog/product/nastennaya-odnoryadnaya-reshetka-shuft-1-wa-100-100/</g:link>
+			<g:image_link>https://rkcdn.ru/products/255fb8b7-4f16-11ef-b8d9-00505601218a/srcSmall.jpg</g:image_link>
+			<g:condition>new</g:condition>
+			<g:availability>in stock</g:availability>
+			<g:price>450 RUB</g:price>
+			<g:brand>SHUFT</g:brand>
+			<g:mpn>НС-0006917</g:mpn>
+			<g:product_type>Главная &gt; Вентиляция &gt; Сетевые элементы &gt; Решетки вентиляционные настенные</g:product_type>
+			<g:product_type>Главная &gt; Теплоизоляция &gt; Паралон</g:product_type>
+			<g:product_type>Главная &gt; Арматура &gt; Балка</g:product_type>
+
+			<g:custom_label_0>686197</g:custom_label_0>
+            <g:custom_label_1>НС-0006917</g:custom_label_1>
+		</item>
+</channel>
+</rss>
